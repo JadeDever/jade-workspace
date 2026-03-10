@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Event Impact Card",
+  "type": "object",
+  "required": [
+    "schema_version", "data_type", "event_id", "event_time", "market_date", "ingested_at",
+    "source", "classification", "subject", "facts", "impact_assessment", "workflow", "verification", "tags", "notes"
+  ],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "data_type": {"const": "event_card"},
+    "event_id": {"type": "string"},
+    "event_time": {"type": "string"},
+    "market_date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "market": {"type": "string", "enum": ["CN-A", "HK", "ALL"]},
+    "ingested_at": {"type": "string"},
+    "source": {"type": "object"},
+    "classification": {"type": "object"},
+    "subject": {"type": "object"},
+    "facts": {"type": "array", "items": {"type": "string"}},
+    "impact_assessment": {"type": "object"},
+    "workflow": {"type": "object"},
+    "verification": {"type": "object"},
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "notes": {"type": ["string", "null"]}
+  }
+}

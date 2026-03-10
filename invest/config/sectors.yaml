@@ -1,0 +1,46 @@
+# 赛道配置
+# 每个赛道标注所属市场
+
+# ── A股赛道 ──
+智能驾驶:
+  market: "CN-A"
+  description: "车载感知、域控、线控执行链条"
+  keywords: ["智能驾驶", "域控制器", "激光雷达", "高阶辅助驾驶"]
+  etfs: ["159869"]
+  benchmark_stocks: ["002920", "002594"]
+
+工业自动化:
+  market: "CN-A"
+  description: "工控、伺服、变频器、工业软件"
+  keywords: ["工控", "伺服", "工业自动化", "机器人"]
+  etfs: ["159551"]
+  benchmark_stocks: ["300124", "601100"]
+
+半导体设备:
+  market: "CN-A"
+  description: "刻蚀、薄膜、清洗、量测设备"
+  keywords: ["半导体设备", "国产替代", "晶圆厂扩产"]
+  etfs: ["512480"]
+  benchmark_stocks: ["688012", "300604"]
+
+# ── 港股赛道 ──
+互联网平台:
+  market: "HK"
+  description: "社交、电商、本地生活、云计算"
+  keywords: ["互联网", "平台经济", "广告", "云计算", "游戏"]
+  etfs: ["513330"]
+  benchmark_stocks: ["00700", "09888", "03690"]
+
+创新药:
+  market: "HK"
+  description: "生物科技、创新药研发、CXO"
+  keywords: ["创新药", "生物科技", "临床管线", "license-out"]
+  etfs: ["513120"]
+  benchmark_stocks: ["01801", "02269", "09926"]
+
+消费:
+  market: "HK"
+  description: "餐饮、运动、美妆、奢侈品"
+  keywords: ["消费复苏", "品牌出海", "下沉市场"]
+  etfs: []
+  benchmark_stocks: ["09987", "02020", "06862"]

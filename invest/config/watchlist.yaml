@@ -1,0 +1,70 @@
+# 观察池配置
+# market: CN-A | HK
+
+core_focus: ["智能驾驶", "工业自动化", "半导体设备", "互联网", "创新药"]
+bench_pool: ["沪深300", "中证500", "创业板指", "恒生指数", "恒生科技指数"]
+
+# ── A股观察池 ──
+stocks:
+  - ticker: "688012"
+    name: "中微公司"
+    market: "CN-A"
+    sector: "半导体设备"
+    reason: "订单与国产替代进展"
+    status: "watch"
+    thesis_stage: "observe"
+    tags: ["semi", "equipment"]
+  - ticker: "300308"
+    name: "中际旭创"
+    market: "CN-A"
+    sector: "光模块"
+    reason: "景气度与估值匹配度跟踪"
+    status: "watch"
+    thesis_stage: "observe"
+    tags: ["ai-infra"]
+
+# ── 港股观察池 ──
+hk_stocks:
+  - ticker: "00700"
+    name: "腾讯控股"
+    market: "HK"
+    sector: "互联网"
+    reason: "回购力度、游戏/广告复苏、AI 布局"
+    status: "watch"
+    thesis_stage: "observe"
+    tags: ["internet", "platform"]
+  - ticker: "03690"
+    name: "美团-W"
+    market: "HK"
+    sector: "互联网"
+    reason: "本地生活盈利改善、海外扩张节奏"
+    status: "watch"
+    thesis_stage: "observe"
+    tags: ["internet", "local-life"]
+  - ticker: "09888"
+    name: "百度集团-SW"
+    market: "HK"
+    sector: "AI"
+    reason: "文心大模型商业化、自动驾驶进展"
+    status: "watch"
+    thesis_stage: "observe"
+    tags: ["ai", "autonomous-driving"]
+
+# ── ETF 观察池 ──
+etfs:
+  - ticker: "512480"
+    name: "半导体ETF"
+    market: "CN-A"
+    sector: "半导体"
+    reason: "赛道风险偏好温度计"
+    status: "watch"
+    thesis_stage: "na"
+    tags: ["etf", "sector"]
+  - ticker: "513330"
+    name: "恒生科技ETF"
+    market: "CN-A"
+    sector: "港股科技"
+    reason: "港股科技板块整体温度"
+    status: "watch"
+    thesis_stage: "na"
+    tags: ["etf", "hk-tech"]

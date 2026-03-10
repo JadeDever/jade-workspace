@@ -1,0 +1,58 @@
+# 组合配置
+# market: CN-A（沪深A股）| HK（港股）
+
+cash_total: 500000
+cash_available: 19583.93
+
+positions:
+  # ── A股持仓 ──
+  - ticker: "300124"
+    name: "汇川技术"
+    asset_type: "stock"
+    market: "CN-A"
+    shares: 1700
+    cost_price: 73.88
+    sector: "工业自动化"
+    bucket: "core"
+    thesis_id: "thesis-300124"
+    tags: ["industry", "automation"]
+  - ticker: "300274"
+    name: "阳光电源"
+    asset_type: "stock"
+    market: "CN-A"
+    shares: 400
+    cost_price: 163.335
+    sector: "新能源"
+    bucket: "core"
+    thesis_id: "thesis-300274"
+    tags: ["solar", "inverter"]
+  - ticker: "002179"
+    name: "中航光电"
+    asset_type: "stock"
+    market: "CN-A"
+    shares: 1600
+    cost_price: 39.815
+    sector: "军工电子"
+    bucket: "core"
+    thesis_id: "thesis-002179"
+    tags: ["defense", "connector"]
+  - ticker: "562500"
+    name: "机器人ETF"
+    asset_type: "etf"
+    market: "CN-A"
+    shares: 50000
+    cost_price: 1.030
+    sector: "机器人"
+    bucket: "satellite"
+    thesis_id: "thesis-562500"
+    tags: ["etf", "robotics"]
+  - ticker: "300750"
+    name: "宁德时代"
+    asset_type: "stock"
+    market: "CN-A"
+    shares: 100
+    cost_price: 365.3
+    sector: "动力电池"
+    bucket: "core"
+    thesis_id: "thesis-300750"
+    tags: ["battery", "ev"]

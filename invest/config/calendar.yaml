@@ -1,0 +1,36 @@
+# 交易日历与工作节奏
+
+# ── A股 ──
+cn_a:
+  timezone: "Asia/Shanghai"
+  pre_market: "08:45"
+  sessions:
+    morning: ["09:30", "11:30"]
+    afternoon: ["13:00", "15:00"]
+  intraday_checkpoints:
+    - "10:00"
+    - "10:30"
+    - "11:00"
+    - "13:30"
+    - "14:00"
+    - "14:30"
+  post_close: "15:20"
+
+# ── 港股 ──
+hk:
+  timezone: "Asia/Hong_Kong"
+  pre_market: "09:00"
+  sessions:
+    morning: ["09:30", "12:00"]
+    afternoon: ["13:00", "16:00"]
+  intraday_checkpoints:
+    - "10:00"
+    - "11:00"
+    - "13:30"
+    - "14:30"
+    - "15:30"
+  post_close: "16:30"
+
+# ── 周报/月报 ──
+weekly_review: "Fri 20:30"
+monthly_review: "LastBizDay 21:00"

@@ -1,0 +1,16 @@
+# 运行时数据路径
+# 脚本和 skill 通过此文件解析实际路径
+
+workspace_root: /Users/afujade/.openclaw/workspace
+
+data_raw: /Users/afujade/.openclaw/workspace/invest/data/raw
+data_normalized: /Users/afujade/.openclaw/workspace/invest/data/normalized
+reports: /Users/afujade/.openclaw/workspace/invest/reports
+
+# invest 子系统自身的路径
+invest_root: /Users/afujade/.openclaw/workspace/invest
+config: /Users/afujade/.openclaw/workspace/invest/config
+scripts: /Users/afujade/.openclaw/workspace/invest/scripts
+theses: /Users/afujade/.openclaw/workspace/invest/theses
+journal: /Users/afujade/.openclaw/workspace/invest/journal
+schemas: /Users/afujade/.openclaw/workspace/invest/data/schemas

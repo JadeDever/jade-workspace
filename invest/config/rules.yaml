@@ -1,0 +1,45 @@
+# 风控规则与触发器
+
+# ── 仓位规则 ──
+single_position_max: 0.20
+sector_exposure_max: 0.35
+
+# ── 止损规则 ──
+hard_stop_loss_pct: -0.10
+profit_retrace_level1_pct: 0.30
+profit_retrace_level2_pct: 0.50
+
+# ── 行为规则 ──
+default_action_without_evidence: "observe"
+allow_average_down: false
+allow_chase_strength: false
+require_trade_plan_before_execution: true
+falsify_action: "reduce_or_exit"
+
+# ── 异常阈值 ──
+abnormal_single_day_move_pct: 0.07
+intraday_alert_change_pct: 0.03
+intraday_refresh_minutes: 15
+
+# ── 盘中触发器 ──
+triggers:
+  intraday_price_move:
+    enabled: true
+    change_pct_abs_gte: 0.03
+  intraday_sector_move:
+    enabled: true
+    sector_change_pct_abs_gte: 0.025
+  run_risk_check:
+    enabled: true
+    on_trigger_only: true
+  run_thesis_update:
+    enabled: true
+    require_event_or_earnings: true
+
+# ── 港股特有规则 ──
+hk_rules:
+  no_price_limit: true
+  t_plus_zero: true
+  short_selling_alert: true
+  min_daily_turnover_hkd: 10000000
+  currency_risk_note: "港币挂钩美元，注意人民币汇率波动对实际收益的影响"

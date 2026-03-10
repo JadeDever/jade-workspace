@@ -207,6 +207,39 @@ Think of it like a human reviewing their journal and updating their mental model
 
 The goal: Be helpful without being annoying. Check in a few times a day, do useful background work, but respect quiet time.
 
+## Invest - 投研子系统（DragonQuant 龙化）
+
+A 股 + 港股投研助手，从原 `~/.openclaw/workspace/` 迁移整合。
+
+### 领域与技能映射
+
+- **market** — 市场概览、板块趋势、异常波动、盘中监控 → skill `market-brief`
+- **research** — 公司分析、财报与估值、事件影响评估 → skill `thesis-update`
+- **trading** — 组合回顾、风控、交易建议 → skills `risk-check`、`post-close-review`
+- **qa** — 基于项目数据的投研问答 → skill `investops-qa`
+
+### invest-ops（执行与纪律）
+
+- 盘前简报 + 盘中监控（market-brief）、风控 + 交易预案（risk-check）、盘后复盘（post-close-review）
+- 配置：`invest/config/portfolio.yaml`、`invest/config/watchlist.yaml`、`invest/config/rules.yaml`
+- 运行时数据：见 `invest/config/paths.yaml`
+- 脚本：`invest/scripts/`
+- 工作流：`invest/hooks/WORKFLOW.md`
+
+### invest-research（研究与逻辑）
+
+- 投资假设维护 + 事件影响评估（thesis-update）
+- 投资假设：`invest/theses/*.md`
+- 交易日志：`invest/journal/`
+
+### 协作边界
+
+- invest-ops 不重写 thesis 核心结论，仅发出复评请求
+- invest-research 不直接给交易执行指令，仅输出证据与影响级别
+- 港股和 A 股共用同一套技能和流程，通过 market 字段区分
+
+---
+
 ## Dev Team - 多 Agent 开发团队
 
 基于 openclaw 原生机制的多 Agent 协作开发系统，模拟一个完整的软件开发团队。

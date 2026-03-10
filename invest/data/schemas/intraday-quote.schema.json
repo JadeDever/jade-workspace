@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Intraday Quotes Snapshot",
+  "type": "object",
+  "required": ["schema_version", "data_type", "snapshot_time", "market_date", "source_batch_id", "items"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "data_type": {"const": "quotes_intraday"},
+    "snapshot_time": {"type": "string"},
+    "market_date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "source_batch_id": {"type": "string"},
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "ticker", "name", "market", "asset_type",
+          "last_price", "prev_close", "change", "change_pct",
+          "high", "low", "volume", "turnover",
+          "is_holding", "is_watchlist", "signals", "source"
+        ],
+        "properties": {
+          "ticker": {"type": "string"},
+          "name": {"type": "string"},
+          "market": {"type": "string", "enum": ["CN-A", "HK"]},
+          "asset_type": {"type": "string", "enum": ["stock", "etf"]},
+          "last_price": {"type": ["number", "null"]},
+          "prev_close": {"type": ["number", "null"]},
+          "change": {"type": ["number", "null"]},
+          "change_pct": {"type": ["number", "null"]},
+          "high": {"type": ["number", "null"]},
+          "low": {"type": ["number", "null"]},
+          "volume": {"type": ["number", "null"]},
+          "turnover": {"type": ["number", "null"]},
+          "is_holding": {"type": "boolean"},
+          "is_watchlist": {"type": "boolean"},
+          "sector": {"type": ["string", "null"]},
+          "signals": {
+            "type": "object",
+            "required": ["abnormal_intraday_move", "hit_hard_stop_loss", "hit_profit_retrace", "trigger_review"],
+            "properties": {
+              "abnormal_intraday_move": {"type": "boolean"},
+              "hit_hard_stop_loss": {"type": "boolean"},
+              "hit_profit_retrace": {"type": "boolean"},
+              "trigger_review": {"type": "boolean"}
+            }
+          },
+          "source": {"type": "object"}
+        }
+      }
+    }
+  }
+}
